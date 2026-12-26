@@ -36,7 +36,7 @@ const next = () => {
           {{ items[current].title }}
         </a>
         <a :href="items[current].link" target="_blank" class="link-accent carousel-link">
-          Visit Article →
+          Visit Article
         </a>
       </div>
     </transition>

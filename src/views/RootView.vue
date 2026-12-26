@@ -4,7 +4,6 @@ import { useAnimatedBackground } from "../composables/useAnimatedBackground";
 import ArticleCarousel from "../components/ArticleCarousel.vue";
 import FeaturedCarousel from "../components/FeaturedCarousel.vue";
 import CertificateCarousel from "../components/CertificateCarousel.vue";
-import ChatBot from "../components/ChatBot.vue";
 import { centerCards, rightCards, carouselCards, featuredCards } from "../data/portfolioCards.js";
 
 const showBackToTop = ref(false);
@@ -112,10 +111,6 @@ const vReveal = {
       <!-- Center column -->
       <div class="w-full flex flex-col gap-3">
 
-        <div v-reveal class="overflow-hidden">
-          <ChatBot />
-        </div>
-
         <div v-reveal class="card overflow-hidden">
           <FeaturedCarousel :items="featuredCards" />
         </div>
@@ -142,10 +137,9 @@ const vReveal = {
                   <span v-if="card.tag" class="tag" aria-hidden="true">{{ card.tag }}</span>
                 </div>
                 <p class="text-sm text-neutral-400">{{ card.description }}</p>
-                <router-link v-if="card.routerLink" :to="card.link" class="link-accent text-sm">{{ card.linkText }}
-                  →</router-link>
+                <router-link v-if="card.routerLink" :to="card.link" class="link-accent text-sm">{{ card.linkText }}</router-link>
                 <a v-else :href="card.link" target="_blank" rel="noopener noreferrer" class="link-accent text-sm">{{
-                  card.linkText }} →</a>
+                  card.linkText }}</a>
               </div>
             </template>
           </div>
@@ -166,7 +160,7 @@ const vReveal = {
             <p class="text-sm text-neutral-400">{{ card.description }}</p>
             <a :href="card.link" target="_blank" rel="noopener noreferrer" class="link-accent text-sm">{{ card.linkText
               }}
-              →</a>
+              </a>
           </div>
         </div>
       </div>

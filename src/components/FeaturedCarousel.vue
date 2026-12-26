@@ -64,7 +64,7 @@ const next = () => {
         </a>
         <p class="featured-desc">{{ items[current].description }}</p>
         <a v-if="items[current].linkText" :href="items[current].link" target="_blank" rel="noopener noreferrer" class="link-accent featured-link">
-          {{ items[current].linkText }} →
+          {{ items[current].linkText }}
         </a>
       </div>
     </transition>
